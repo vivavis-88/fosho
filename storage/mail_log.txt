@@ -1,0 +1,125 @@
+======================================================================
+Timestamp: 2026-11-25 15:07:05
+Status:    SIMULATED (Gmail SMTP not configured in config/mail.php)
+To:        Test Rider Applicant <test.applicant.verify@gmail.com>
+Subject:   MEMOLOG: Your Rider Application Has Been Approved!
+Body:
+MEMOLOG
+Delivery Auditing &amp; Rider Earnings
+
+Application Approved
+Hi Test Rider Applicant,
+Great news! Your rider application for MEMOLOG has been reviewed and approved by the Administrator. Your rider account is now active.
+Assigned Rider Code: RDR-003
+Login Email: test.applicant.verify@gmail.com
+
+Admin Note: Approved for testing
+Sign in using the email and password you registered with to view your assigned deliveries, track your daily quota, verify items, and monitor your earnings.
+Sign In to MEMOLOG
+This is an automated message from MEMOLOG Delivery Operations.
+
+======================================================================
+Timestamp: 2026-12-01 04:32:17
+Status:    SIMULATED (Gmail SMTP not configured in config/mail.php)
+To:        System Administrator <hakienma@gmail.com>
+Subject:   MEMOLOG: Administrator 2FA Verification Code
+Body:
+MEMOLOG
+Administrator Two-Factor Authentication
+
+An Administrator sign-in attempt was initiated for System Administrator.
+Enter the 6-digit verification code below to complete sign-in. This code expires in 10 minutes.
+762383
+If you did not initiate this sign-in, please change your Administrator password immediately.
+
+Sent to the configured ADMIN_2FA_EMAIL address.
+
+======================================================================
+Timestamp: 2026-12-01 05:14:36
+Status:    SENT via Gmail SMTP
+To:        System Administrator <hakienma@gmail.com>
+Subject:   MEMOLOG: Administrator 2FA Code (046084)
+Body:
+MMEMOLOGADMIN 2FA
+Administrator Sign-In Verification
+An Administrator sign-in attempt was initiated for System Administrator.
+Enter the 6-digit code below on the MEMOLOG verification screen to complete Administrator sign-in.
+Verification Code
+0
+4
+6
+0
+8
+4
+Expires in 10 minutes &middot; Single use only
+
+If you did not initiate this sign-in, change your Administrator password immediately. Sent to the configured ADMIN_2FA_EMAIL.
+
+MEMOLOG Security &middot; Automated OTP Delivery
+
+======================================================================
+Timestamp: 2026-12-05 08:17:47
+Status:    SENT via Gmail SMTP
+To:        System Administrator <hakienma@gmail.com>
+Subject:   MEMOLOG: Administrator 2FA Code (184051)
+Body:
+MMEMOLOGADMIN 2FA
+Administrator Sign-In Verification
+An Administrator sign-in attempt was initiated for System Administrator.
+Enter the 6-digit code below on the MEMOLOG verification screen to complete Administrator sign-in.
+Verification Code
+1
+8
+4
+0
+5
+1
+Expires in 10 minutes &middot; Single use only
+
+If you did not initiate this sign-in, change your Administrator password immediately. Sent to the configured ADMIN_2FA_EMAIL.
+
+MEMOLOG Security &middot; Automated OTP Delivery
+
+======================================================================
+Timestamp: 2026-12-05 13:31:53
+Status:    SENT via Gmail SMTP
+To:        System Administrator <hakienma@gmail.com>
+Subject:   MEMOLOG: Administrator 2FA Code (668115)
+Body:
+MMEMOLOGADMIN 2FA
+Administrator Sign-In Verification
+An Administrator sign-in attempt was initiated for System Administrator.
+Enter the 6-digit code below on the MEMOLOG verification screen to complete Administrator sign-in.
+Verification Code
+6
+6
+8
+1
+1
+5
+Expires in 10 minutes &middot; Single use only
+
+If you did not initiate this sign-in, change your Administrator password immediately. Sent to the configured ADMIN_2FA_EMAIL.
+
+MEMOLOG Security &middot; Automated OTP Delivery
+
+======================================================================
+Timestamp: 2026-12-05 13:32:23
+Status:    SENT via Gmail SMTP
+To:        Bonji <bonjii@gmail.com>
+Subject:   MEMOLOG: Your Rider Application Has Been Approved!
+Body:
+MEMOLOG
+Delivery Auditing &amp; Rider Earnings
+
+Application Approved
+Hi Bonji,
+Great news! Your rider application for MEMOLOG has been reviewed and approved by the Administrator. Your rider account is now active.
+Assigned Rider Code: RDR-003
+Login Email: bonjii@gmail.com
+
+Admin Note: Welcome to MEMOLOG!
+Sign in using the email and password you registered with to view your assigned deliveries, track your daily quota, verify items, and monitor your earnings.
+Sign In to MEMOLOG
+This is an automated message from MEMOLOG Delivery Operations.
+
